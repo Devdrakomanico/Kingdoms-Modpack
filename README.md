@@ -6,7 +6,7 @@
 
 ![Estado: Inicial](https://img.shields.io/badge/Estado-Inicial-69479b?style=flat-square) ![Distribuição: Indisponível](https://img.shields.io/badge/Distribui%C3%A7%C3%A3o-Indispon%C3%ADvel-40334f?style=flat-square)
 
-[Portfólio Drakomanico](https://github.com/Devdrakomanico)
+[Portfólio Drakomanico](https://github.com/Devdrakomanico) · [YouTube](https://www.youtube.com/@drakomanico) · [Instagram](https://www.instagram.com/drakomanico/)
 
 </div>
 
